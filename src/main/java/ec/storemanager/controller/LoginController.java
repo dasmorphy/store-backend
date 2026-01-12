@@ -26,7 +26,7 @@ public class LoginController {
             throw new GenericException("El campo 'password' es obligatorio", 400);
         }
 
-        if (!request.getUser().equals("VERIS") || !request.getPassword().equals("PRUEBAS123")) {
+        if (!request.getUser().equals("admin") || !request.getPassword().equals("admin")) {
             throw new GenericException("Credenciales incorrectas", 401);
         }
 
